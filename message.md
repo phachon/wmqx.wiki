@@ -275,7 +275,7 @@
 ```
 
 ## 7. Reload message
-reload and init all message and consumer to rabbitmq
+Redeclare message and consumer to rabbitmq.
 - Path: /message/reload?
 - Request: HTTP
 - Method: GET

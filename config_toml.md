@@ -44,8 +44,8 @@ failRetryTime = 5
 ```
 
 ### rabbitmq
-[rabbitmq]
 ```
+[rabbitmq]
 host = "127.0.0.1"
 port = 5672
 username = "test"

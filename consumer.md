@@ -134,7 +134,7 @@
 ```
 
 ## 5. Get consumer by consumerId
-- Path: /message/GetConsumerById?
+- Path: /consumer/getConsumerById?
 - Request: HTTP
 - Method: GET
 - Auth Token: true -> [How to pass token?](token)

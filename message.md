@@ -189,3 +189,116 @@
     "data": []
 }
 ```
+
+## 6. Get Message by name
+- Path: /message/getMessageByName?
+- Request: HTTP
+- Method: GET
+- Auth Token: true -> [How to pass token?](token)
+- Params: 
+
+|name|type|required|description|comment|
+|---|----|-------|----|----|
+|name|string|true|message name||
+
+- Success：
+```
+{
+    "code": 1,
+    "message": "success",
+    "data": {
+         "consumers": [
+          {
+            "id": "48b441f9-a54b-487c-4ec5-3d81d3282f2a",
+            "url": "http://127.0.0.1:80/test222.php",
+	    "route_key": "test222",
+	    "timeout": 2000,
+	    "code": 200,
+	    "check_code": true,
+	    "comment": ""
+	  }
+	],
+	"durable": true,
+	"is_need_token": true,
+	"mode": "topic",
+	"name": "ada",
+	"token": "this is tokenssss",
+	"comment": "this is comment"
+    }
+}
+```
+- Failed：
+```
+{
+    "code": 0,
+    "message": "error",
+    "data": {}
+}
+```
+
+## 7. Get consumers by name
+- Path: /message/getConsumersByName?
+- Request: HTTP
+- Method: GET
+- Auth Token: true -> [How to pass token?](token)
+- Params: 
+
+|name|type|required|description|comment|
+|---|----|-------|----|----|
+|name|string|true|message name||
+
+- Success：
+```
+{
+    "code": 1,
+    "message": "success",
+    "data": [
+          {
+            "id": "48b441f9-a54b-487c-4ec5-3d81d3282f2a",
+            "url": "http://127.0.0.1:80/test222.php",
+	    "route_key": "test222",
+	    "timeout": 2000,
+	    "code": 200,
+	    "check_code": true,
+	    "comment": ""
+	  }
+    ]
+}
+```
+- Failed：
+```
+{
+    "code": 0,
+    "message": "error",
+    "data": []
+}
+```
+
+## 7. Reload message
+reload and init all message and consumer to rabbitmq
+- Path: /message/reload?
+- Request: HTTP
+- Method: GET
+- Auth Token: true -> [How to pass token?](token)
+- Params: 
+
+|name|type|required|description|comment|
+|---|----|-------|----|----|
+|name|string|true|message name||
+
+- Success：
+```
+{
+    "code": 1,
+    "message": "reload success",
+    "data": {}
+}
+```
+- Failed：
+```
+{
+    "code": 0,
+    "message": "error",
+    "data": {}
+}
+```

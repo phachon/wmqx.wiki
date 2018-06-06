@@ -20,7 +20,7 @@
     "message": "success",
     "data": [
          "{\"timestamp\":1527762161,\"timestamp_format\":\"2018-05-31 18:22:41\",\"millisecond\":1527762161406,\"millisecond_format\":\"2018-05-31 18:22:41.406\",\"level\":6,\"level_string\":\"Info\",\"body\":\"Init QMessage file success!\",\"file\":\"main.go\",\"line\":40,\"function\":\"main.initQMessage\"}",// a line of the log
-"{\"timestamp\":1527762161,\"timestamp_format\":\"2018-05-31 18:22:41\",\"millisecond\":1527762161406,\"millisecond_format\":\"2018-05-31 18:22:41.406\",\"level\":6,\"level_string\":\"Info\",\"body\":\"Init QMessage file success!\",\"file\":\"main.go\",\"line\":40,\"function\":\"main.initQMessage\"}" // a line of the log
+         "{\"timestamp\":1527762161,\"timestamp_format\":\"2018-05-31 18:22:41\",\"millisecond\":1527762161406,\"millisecond_format\":\"2018-05-31 18:22:41.406\",\"level\":6,\"level_string\":\"Info\",\"body\":\"Init QMessage file success!\",\"file\":\"main.go\",\"line\":40,\"function\":\"main.initQMessage\"}" // a line of the log
     ]
 }
 ```
@@ -46,9 +46,9 @@ all log file list
     "code": 1,
     "message": "success",
     "data": [
-         "/www/wmqx/log/error.log",
-         "/www/wmqx/log/ingo.log",
-         "/www/wmqx/log/access.log"
+         "error.log",
+         "info.log",
+         "access.log"
     ]
 }
 ```
@@ -69,7 +69,9 @@ all log file list
 - Auth Token: false
 - Params: 
 
-
+|name|type|required|description|comment|
+|---|----|-------|----|----|
+|filename|string|true|log filename||
 
 - Success：
 download success

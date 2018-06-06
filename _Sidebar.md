@@ -14,6 +14,4 @@
     - [publish](publish)
 - Publish Sdk
     - [PHP](publish_sdk)
-    - [Java](publish_java)
     - [Go](publish_go)
-    - [Python](publish_python)

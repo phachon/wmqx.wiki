@@ -4,6 +4,7 @@
     - [config.toml](config_toml)
     - [message.json](message_json)
 - Manager Api 
+    - [authToken](token)
     - [message](message)
     - [consumer](consumer)
     - [system](system)

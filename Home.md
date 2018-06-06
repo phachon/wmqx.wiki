@@ -1,4 +1,6 @@
-Welcome to the wmqx wiki!
+## Welcome to the wmqx wiki!
+
+WMQX working principle is as follows:
 
 [![wmqx](https://github.com/phachon/wmqx/blob/master/docs/images/wmqx.png)](https://github.com/phachon/wmqx)
 
